@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth transitions */
+* { scroll-behavior: smooth; }
+
+/* Reusable utilities */
+.container-responsive { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.btn-primary { @apply inline-flex items-center justify-center rounded-xl px-5 py-3 font-medium bg-brand-600 text-white hover:bg-brand-700 transition; }
+.btn-ghost { @apply inline-flex items-center justify-center rounded-xl px-5 py-3 font-medium border border-gray-300 hover:bg-gray-100 transition; }
+.card { @apply bg-white rounded-2xl shadow-sm ring-1 ring-gray-100; }
